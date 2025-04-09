@@ -1,0 +1,230 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+#screen {
+  width: 100%;
+  aspect-ratio: 16/9;
+  position: relative;
+}
+
+#game {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+#start {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: none;
+}
+
+#game_over {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: none;
+}
+
+#level_complete {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: none;
+}
+
+#game_background {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-image: url("/billeder/SVG/baggrund.svg");
+  background-size: cover;
+}
+
+#game_elements {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+#fore_ground {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+#game_ui {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+.pos1 {
+  top: 25%;
+}
+
+.pos2 {
+  top: 35%;
+}
+.pos3 {
+  top: 45%;
+}
+
+.pos4 {
+  top: 55%;
+}
+.pos5 {
+  top: 65%;
+}
+
+.pos6 {
+  top: 75%;
+}
+
+.delay1 {
+  animation-delay: 0s;
+}
+
+.delay2 {
+  animation-delay: 0.2s;
+}
+.delay3 {
+  animation-delay: 0.4s;
+}
+
+.delay4 {
+  animation-delay: 0.6s;
+}
+.delay5 {
+  animation-delay: 0.8s;
+}
+
+.delay6 {
+  animation-delay: 0.1s;
+}
+
+#score_board {
+  position: absolute;
+  bottom: 5%;
+  right: 5%;
+  aspect-ratio: 105/270;
+  width: 5%;
+  background-image: url(/billeder/SVG/Tegnebræt\ 6.svg);
+  background-size: 100%;
+  background-repeat: no-repeat;
+}
+
+#points {
+  font-family: "Gorditas", serif;
+  font-size: xx-large;
+  margin-top: 148%;
+  margin-left: 29%;
+}
+
+#life_board {
+  position: absolute;
+  bottom: 5%;
+  left: 5%;
+  aspect-ratio: 135/115;
+  width: 5%;
+  background-image: url(/billeder/SVG/Tegnebræt\ 4.svg);
+  background-size: 100%;
+  background-repeat: no-repeat;
+}
+
+#liv {
+  font-family: "Gorditas", serif;
+  font-size: xx-large;
+  margin-left: 120%;
+}
+
+#trold_container {
+  position: absolute;
+  top: 60%;
+  left: -20%;
+  width: 10%;
+  aspect-ratio: 150/180;
+  z-index: 100;
+}
+
+#trold_sprite {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-image: url("/billeder/SVG/trold.svg");
+}
+
+#fe_container {
+  position: absolute;
+  top: 30%;
+  left: -20%;
+  width: 10%;
+  aspect-ratio: 150/180;
+}
+#fe_sprite {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-image: url("/billeder/SVG/fe.svg");
+}
+
+.slide {
+  animation-name: slide_kf;
+  animation-duration: 10s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.stop {
+  animation-play-state: paused;
+}
+
+.gone {
+  animation-name: gone_kf;
+  animation-duration: 0.5s;
+  animation-timing-function: linear;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+
+@keyframes slide_kf {
+  100% {
+    translate: 1500% 0;
+  }
+}
+
+@keyframes gone_kf {
+  100% {
+    rotate: 360deg;
+    opacity: 0;
+    scale: 0;
+  }
+}

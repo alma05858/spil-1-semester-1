@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gorditas:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="spil.css">
+
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Forside</a></li>
+                <li><a href="spil.html">Spil</a></li>
+                <li><a href="grafik.html">Grafik</a></li>
+                <li><a href="assets.html">Assets</a></li>
+                <li><a href="teknik.html">Teknik</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <div id="screen">
+            <div id="game">
+                <div id="game_background"></div>
+                <div id="game_elements">
+                    <div id="trold_container" class="slide">
+                        <div id="trold_sprite"></div>
+                    </div>
+                    <div id="fe_container" class="slide">
+                        <div id="fe_sprite"></div>
+                    </div>
+
+                </div>
+                <div id="fore_ground"></div>
+                <div id="game_ui">
+                    <div id="score_board">
+                        <div id="points">0</div>
+                    </div>
+                    <div id="life_board">
+                        <div id="liv">3</div>
+                    </div>
+                    <div id="time_board"></div>
+                </div>
+                <div id="start"></div>
+                <div id="game_over"></div>
+                <div id="level_complete"></div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
