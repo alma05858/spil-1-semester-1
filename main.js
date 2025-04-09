@@ -2,6 +2,10 @@ let points;
 
 let liv;
 
+function nyRand(max) {
+  return Math.floor(Math.random() * max) + 1;
+}
+
 window.addEventListener("load", sidenVises);
 
 function sidenVises() {
@@ -23,19 +27,24 @@ function startSpil() {
   //random position og random delay
   //Random position og random delay
   //Start slide -animationer på elementer
+
+  document.querySelector("#fe_container").classList.add("slide", "pos" + nyRand(6), "delay" + nyRand(6));
+  document.querySelector("#trold_container").classList.add("slide", "pos" + nyRand(6), "delay" + nyRand(6));
+
   //fald animation kørt en gang
   //fald animation kørt en gang
   //timer animation færdig
   document.querySelector("#fe_container").addEventListener("mousedown", clickFe);
   document.querySelector("#trold_container").addEventListener("mousedown", clickTrold);
-  //document.querySelector("#fe_container").addEventListener("animationiteration", feSlideEnd);
+  document.querySelector("#fe_container").addEventListener("animationiteration", feSlideEnd);
   document.querySelector("#trold_container").addEventListener("animationiteration", troldSlideEnd);
+  document.querySelector.removeEventListener("mousedown", clickFe);
+  document.querySelector.removeEventListener("mousedown", clickTrold);
 }
 
 function clickFe() {
   //skjul andre skærme
   console.log("clickFe");
-  document.querySelector.removeEventListener("mousedown", clickFe);
   //du mister et point
   //skriv point ud
   //afspil græde lyd
@@ -48,6 +57,11 @@ function clickFe() {
   document.querySelector("#fe_container").addEventListener("animationend", feClickReset);
 }
 
+function feSlideEnd() {
+  console.log("feSlideEnd");
+  feClickReset();
+}
+
 function feClickReset() {
   //skjul andre skærme
   console.log("feClickReset");
@@ -57,14 +71,13 @@ function feClickReset() {
   //ny random position
   //genstart slide -animation
   document.querySelector("#fe_container").offsetLeft;
-  document.querySelector("#fe_container").classList.add("slide");
+  document.querySelector("#fe_container").classList.add("slide", "pos" + nyRand(6));
   document.querySelector.addEventListener("mousedown", clickFe);
 }
 
 function clickTrold() {
   //skjul andre skærme
   console.log("clickTrold");
-  document.querySelector.removeEventListener("mousedown", clickTrold);
   //får et point
   //skriv point ind
   //afspil trylle puf lyd
@@ -93,7 +106,7 @@ function troldClickReset() {
   //ny random position
   //genstart slide -animation
   document.querySelector("#trold_container").offsetLeft;
-  document.querySelector("#trold_container").classList.add("slide");
+  document.querySelector("#trold_container").classList.add("slide", "pos" + nyRand(6));
   document.querySelector.addEventListener("mousedown", clickTrold);
 }
 
