@@ -21,9 +21,17 @@ function startSpil() {
   console.log("startSpil");
   //nustil point og liv
   points = 0;
-  liv = 3;
+
   //skriv point og lyd ud
-  //start timer -animation
+  liv = 3;
+  document.querySelector("#liv1").classList.remove("life_loss");
+  document.querySelector("#liv2").classList.remove("life_loss");
+  document.querySelector("#liv3").classList.remove("life_loss");
+
+  //start timer
+  document.querySelector("#time_sprite").classList.add("timer");
+  //timer done
+  document.querySelector("#time_container").addEventListener("animationend", stopSpillet);
   //random position og random delay
   //Random position og random delay
   //Start slide -animationer på elementer
@@ -36,7 +44,7 @@ function startSpil() {
   //timer animation færdig
   document.querySelector("#fe_container").addEventListener("mousedown", clickFe);
   document.querySelector("#trold_container").addEventListener("mousedown", clickTrold);
-  document.querySelector("#fe_container").addEventListener("animationiteration", feSlideEnd);
+  document.querySelector("#fe_container").addEventListener("animationiteration", feClickReset);
   document.querySelector("#trold_container").addEventListener("animationiteration", troldSlideEnd);
   document.querySelector.removeEventListener("mousedown", clickFe);
   document.querySelector.removeEventListener("mousedown", clickTrold);
@@ -93,9 +101,16 @@ function clickTrold() {
 
 function troldSlideEnd() {
   console.log("troldSlideEnd");
+  document.querySelector("#liv" + liv).classList.add("life_loss");
   liv--;
-  document.querySelector("#liv").textContent = liv;
-  troldClickReset();
+  document.querySelector("#trold_container").classList = "";
+  document.querySelector("#trold_sprite").classList = "";
+  //vis element igen
+  //ny random position
+  //genstart slide -animation
+  document.querySelector("#trold_container").offsetLeft;
+  document.querySelector("#trold_container").classList.add("slide", "pos" + nyRand(6));
+  document.querySelector("#trold_container").addEventListener("mousedown", clickTrold);
 }
 
 function troldClickReset() {
@@ -107,7 +122,7 @@ function troldClickReset() {
   //genstart slide -animation
   document.querySelector("#trold_container").offsetLeft;
   document.querySelector("#trold_container").classList.add("slide", "pos" + nyRand(6));
-  document.querySelector.addEventListener("mousedown", clickTrold);
+  document.querySelector("#trold_container").addEventListener("mousedown", clickTrold);
 }
 
 function troldSlideReset() {

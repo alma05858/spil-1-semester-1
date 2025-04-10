@@ -151,19 +151,28 @@ img {
 
 #life_board {
   position: absolute;
-  bottom: 5%;
-  left: 5%;
-  aspect-ratio: 135/115;
-  width: 5%;
-  background-image: url(/billeder/SVG/Tegnebræt\ 4.svg);
-  background-size: 100%;
-  background-repeat: no-repeat;
+  top: 15%;
+  left: 6%;
+  width: 15%;
+  display: flex;
+  gap: 5%;
 }
 
-#liv {
-  font-family: "Gorditas", serif;
-  font-size: xx-large;
-  margin-left: 120%;
+#life_board img {
+  width: 100%;
+}
+
+#liv1,
+#liv2,
+#liv3 {
+  width: 25%;
+  aspect-ratio: 645/585;
+  background-image: url(/billeder/SVG/Tegnebræt\ 4.svg);
+  background-size: cover;
+}
+
+.life_loss {
+  display: none;
 }
 
 #trold_container {
@@ -227,5 +236,40 @@ img {
     rotate: 360deg;
     opacity: 0;
     scale: 0;
+  }
+}
+
+#time_container {
+  position: absolute;
+  width: 30%;
+  aspect-ratio: 30/6;
+  border: 2px solid black;
+  background-color: rgb(200, 200, 200);
+}
+
+#time_sprite {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(89, 255, 47);
+  transform-origin: right;
+}
+
+.timer {
+  animation-name: timer_kf;
+  animation-duration: 15s;
+  animation-iteration-count: 1;
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+}
+
+@keyframes timer_kf {
+  50% {
+    background-color: rgb(252, 255, 47);
+  }
+
+  100% {
+    scale: 0 1;
+    background-color: rgb(255, 47, 47);
   }
 }
