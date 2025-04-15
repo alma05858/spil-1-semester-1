@@ -131,6 +131,18 @@ img {
   animation-delay: 0.1s;
 }
 
+.speed1 {
+  animation-duration: 5s;
+}
+
+.speed2 {
+  animation-duration: 3s;
+}
+
+.speed3 {
+  animation-duration: 2s;
+}
+
 #score_board {
   position: absolute;
   bottom: 5%;
@@ -203,7 +215,6 @@ img {
 
 .slide {
   animation-name: slide_kf;
-  animation-duration: 10s;
   animation-timing-function: linear;
   animation-iteration-count: infinite;
   animation-fill-mode: both;
