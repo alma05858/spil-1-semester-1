@@ -37,7 +37,7 @@ function startSpil() {
   speed = "speed1";
 
   //start timer
-  document.querySelector("#time_sprite").classList.add("timer");
+  document.querySelector("#time_sprite2").classList.add("timer");
   //timer done
   document.querySelector("#time_container").addEventListener("animationend", stopSpillet);
   //random position og random delay
