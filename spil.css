@@ -10,6 +10,71 @@ img {
   display: block;
 }
 
+/************ nav bar *************/
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #ffffff;
+  font-family: "Gorditas", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+header,
+header a {
+  text-decoration: none;
+  color: #ec6080;
+}
+
+.logo {
+  font-size: x-large;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  margin-right: 20px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 10px;
+  color: #ec6080;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+
+.menu a.active {
+  border-bottom: 3px solid #ec6080;
+}
+
+.menu a.active {
+  border-bottom: 3px solid #ec6080;
+  padding-bottom: 5px;
+}
+
+/***********************************/
+
 #screen {
   width: 100%;
   aspect-ratio: 16/9;
