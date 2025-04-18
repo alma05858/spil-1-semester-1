@@ -76,6 +76,19 @@ nav {
 
 /***********************************/
 
+h1 {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+h2,
+h3 {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
 #pitch {
   width: 100%;
   height: 100%;
@@ -364,3 +377,6 @@ nav {
     clip-path: inset(100% 0 0);
   }
 }
+
+/*********** Assetlist **************/
+/************************************/
