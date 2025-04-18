@@ -379,4 +379,62 @@ h3 {
 }
 
 /*********** Assetlist **************/
+
+.asset-side img {
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+
+#game-result-container {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+}
+
+#game-result,
+#game-result2 {
+  text-align: center;
+  width: 200px;
+}
+
+#game-result img,
+#game-result2 img {
+  width: 100%;
+  height: auto;
+  margin-top: 2px;
+}
+
+/***#fe-container {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+}
+
+#fe1,
+#fe2,
+#fe3 {
+  text-align: center;
+  width: 200px;
+}
+
+#fe1 img,
+#fe2 img,
+#fe3 img {
+  width: 100%;
+  height: auto;
+  margin-top: 2px;
+}****/
+
 /************************************/
+
+/********* Grafik side *************/
+
+.grafik-side img {
+  margin: 15px 0 150px 0;
+}
+
+.grafik-side h3 {
+  margin-left: 15px;
+}
+
+/********* Grafik side *************/
