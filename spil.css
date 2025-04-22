@@ -264,12 +264,13 @@ h3 {
 }
 
 #fore_ground {
-  width: 100%;
-  height: 100%;
+  width: 16%;
+  aspect-ratio: 426/624;
+  background-size: cover;
   position: absolute;
-  top: 0;
-  left: 0;
-  pointer-events: none;
+  top: 55%;
+  left: 82%;
+  background-image: url(billeder/SVG/prinsesse.svg);
 }
 
 #game_ui {
@@ -307,26 +308,75 @@ h3 {
   top: 75%;
 }
 
+.pos7 {
+  top: 20%;
+}
+
+.pos8 {
+  top: 30%;
+}
+
+.pos9 {
+  top: 30%;
+}
+
+.pos10 {
+  top: 40%;
+}
+
+.pos11 {
+  top: 50%;
+}
+
+.pos12 {
+  top: 50%;
+}
+
+.pos13 {
+  top: 60%;
+}
+
+.pos14 {
+  top: 60%;
+}
+
+.pos15 {
+  top: 60%;
+}
+
 .delay1 {
   animation-delay: 0s;
 }
 
 .delay2 {
-  animation-delay: 0.2s;
+  animation-delay: 0.5s;
 }
 .delay3 {
-  animation-delay: 0.4s;
-}
-
-.delay4 {
-  animation-delay: 0.6s;
-}
-.delay5 {
   animation-delay: 0.8s;
 }
 
+.delay4 {
+  animation-delay: 8s;
+}
+
+.delay5 {
+  animation-delay: 15s;
+}
+
 .delay6 {
-  animation-delay: 0.1s;
+  animation-delay: 1s;
+}
+
+.delay7 {
+  animation-delay: 1.5s;
+}
+
+.delay8 {
+  animation-delay: 2s;
+}
+
+.delay9 {
+  animation-delay: 3s;
 }
 
 .speed1 {
@@ -343,27 +393,37 @@ h3 {
 
 #score_board {
   position: absolute;
-  bottom: 5%;
-  right: 5%;
+  top: 10%;
+  left: 8%;
   aspect-ratio: 105/270;
-  width: 5%;
-  background-image: url(/billeder/SVG/Tegnebræt\ 6.svg);
+  width: 3%;
+  background-image: url(/billeder/SVG/trold.svg);
   background-size: 100%;
   background-repeat: no-repeat;
+}
+
+#kryds {
+  position: absolute;
+  width: 50%;
+  aspect-ratio: 76/67;
+  top: 23%;
+  left: 120%;
+  background-image: url(/billeder/SVG/kryds.svg);
+  background-size: cover;
 }
 
 #points {
   font-family: "Gorditas", serif;
   font-size: xx-large;
-  margin-top: 148%;
-  margin-left: 29%;
+  margin-top: 23%;
+  margin-left: 200%;
 }
 
 #life_board {
   position: absolute;
-  top: 15%;
-  left: 6%;
-  width: 15%;
+  top: 18%;
+  left: 7%;
+  width: 12%;
   display: flex;
   gap: 5%;
 }
@@ -414,6 +474,7 @@ h3 {
   position: absolute;
   width: 10%;
   aspect-ratio: 150/180;
+  z-index: 100;
   left: -10%;
 }
 #fe_sprite {
@@ -474,7 +535,10 @@ h3 {
 
 #time_container {
   position: absolute;
-  width: 10%;
+  top: 9%;
+  left: 25%;
+  position: absolute;
+  width: 4%;
   aspect-ratio: 73.44/143.04;
 }
 
@@ -536,27 +600,6 @@ h3 {
   height: auto;
   margin-top: 2px;
 }
-
-/***#fe-container {
-  display: flex;
-  flex-direction: row;
-  gap: 40px;
-}
-
-#fe1,
-#fe2,
-#fe3 {
-  text-align: center;
-  width: 200px;
-}
-
-#fe1 img,
-#fe2 img,
-#fe3 img {
-  width: 100%;
-  height: auto;
-  margin-top: 2px;
-}****/
 
 /************************************/
 
