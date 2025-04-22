@@ -18,15 +18,36 @@ window.addEventListener("load", sidenVises);
 
 function sidenVises() {
   console.log("sidenVises");
-  //skjul andre skærme
-  //vis start skærm
-  //klik på start knap
-  startSpil();
+  document.querySelector("#game_over").classList.add("hide");
+  document.querySelector("#level_complete").classList.add("hide");
+  document.querySelector("#intro").classList.add("hide");
+  document.querySelector("#start").classList.remove("hide");
+
+  document.querySelector("#start_knap").addEventListener("click", pitch);
+}
+
+function pitch() {
+  console.log("pitch");
+  // Skjul andre skærme
+  document.querySelector("#game_over").classList.add("hide");
+  document.querySelector("#level_complete").classList.add("hide");
+  document.querySelector("#start").classList.add("hide");
+
+  // Vis pitch skærm
+  document.querySelector("#intro").classList.remove("hide");
+
+  document.querySelector("#intro_knap").addEventListener("click", startSpil);
 }
 
 function startSpil() {
   //skjul andre skærme
   console.log("startSpil");
+
+  document.querySelector("#game_over").classList.add("hide");
+  document.querySelector("#level_complete").classList.add("hide");
+  document.querySelector("#start").classList.add("hide");
+  document.querySelector("#intro").classList.add("hide");
+
   //nustil point og liv
   points = 0;
 
@@ -217,7 +238,7 @@ function stopSpillet() {
   //point > 10
   if (liv <= 0) {
     gameOver();
-  } else if (points >= 10) {
+  } else if (points >= 3) {
     levelComplete();
   } else {
     gameOver();
@@ -227,11 +248,16 @@ function stopSpillet() {
 function gameOver() {
   console.log("gameOver");
   //vis gameover skærm
+  document.querySelector("#game_over").classList.remove("hide");
   //klik genstart1
+  document.querySelector("#game_over_knap").addEventListener("click", startSpil);
 }
 
 function levelComplete() {
   console.log("levelComplete");
   //vis levelcomplete skærm
-  //klik genstart2
+  document.querySelector("#level_complete").classList.remove("hide");
+
+  //Klik på genstart2
+  document.querySelector("#level_complete_knap").addEventListener("click", startSpil);
 }

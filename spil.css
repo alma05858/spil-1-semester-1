@@ -119,25 +119,130 @@ h3 {
   position: absolute;
   top: 0;
   left: 0;
-  display: none;
+  background-size: cover;
+  z-index: 1000;
+  background-image: url(billeder/SVG/startskærm.svg);
+}
+
+#start_knap {
+  z-index: 9999;
+  width: 8%;
+  aspect-ratio: 178/161;
+  background-size: cover;
+  position: absolute;
+  top: 37%;
+  left: 50%;
+  cursor: pointer;
+  pointer-events: auto;
+  background-image: url("billeder/SVG/startskærmknapfr.svg");
+
+  animation-name: pulse_kf;
+  animation-duration: 0.5s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-direction: alternate;
+}
+
+@keyframes pulse_kf {
+  100% {
+    scale: 1.2;
+  }
+}
+
+#intro {
+  z-index: 9999;
+  width: 32%;
+  aspect-ratio: 587/648;
+  background-size: cover;
+  position: absolute;
+  top: 20%;
+  left: 31.5%;
+  background-image: url(billeder/SVG/intro.svg);
+}
+
+#intro_knap {
+  z-index: 9999;
+  width: 42%;
+  aspect-ratio: 247/60;
+  background-size: cover;
+  position: absolute;
+  top: 82%;
+  left: 28%;
+  cursor: pointer;
+  pointer-events: auto;
+  background-image: url("billeder/SVG/introknap.svg");
+
+  animation-name: intropulse_kf;
+  animation-duration: 0.5s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-direction: alternate;
+}
+
+@keyframes intropulse_kf {
+  100% {
+    scale: 1.1;
+  }
 }
 
 #game_over {
-  width: 100%;
-  height: 100%;
+  z-index: 9999;
+  width: 32%;
+  aspect-ratio: 587/648;
+  background-size: cover;
   position: absolute;
-  top: 0;
-  left: 0;
-  display: none;
+  top: 20%;
+  left: 31.5%;
+  background-image: url(billeder/SVG/gaveoverskærm.svg);
+}
+
+#game_over_knap {
+  z-index: 9999;
+  width: 42%;
+  aspect-ratio: 247/60;
+  background-size: cover;
+  position: absolute;
+  top: 32%;
+  left: 48%;
+  cursor: pointer;
+  pointer-events: auto;
+  background-image: url("billeder/SVG/gameoverknap.svg");
+
+  animation-name: intropulse_kf;
+  animation-duration: 0.5s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-direction: alternate;
 }
 
 #level_complete {
-  width: 100%;
-  height: 100%;
+  z-index: 9999;
+  width: 32%;
+  aspect-ratio: 587/648;
+  background-size: cover;
   position: absolute;
-  top: 0;
-  left: 0;
-  display: none;
+  top: 20%;
+  left: 31.5%;
+  background-image: url(billeder/SVG/game_complete_skærm.svg);
+}
+
+#level_complete_knap {
+  z-index: 9999;
+  width: 42%;
+  aspect-ratio: 247/60;
+  background-size: cover;
+  position: absolute;
+  top: 32%;
+  left: 48%;
+  cursor: pointer;
+  pointer-events: auto;
+  background-image: url("billeder/SVG/game_complete_knap.svg");
+
+  animation-name: intropulse_kf;
+  animation-duration: 0.5s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-direction: alternate;
 }
 
 #game_background {
@@ -174,6 +279,10 @@ h3 {
   top: 0;
   left: 0;
   pointer-events: none;
+}
+
+.hide {
+  display: none;
 }
 
 .pos1 {
