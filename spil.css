@@ -276,7 +276,8 @@ h3 {
   display: none;
 }
 
-#trold_container {
+#trold_container,
+#trold_container2 {
   position: absolute;
   width: 10%;
   aspect-ratio: 150/180;
@@ -288,6 +289,13 @@ h3 {
   height: 100%;
   background-size: cover;
   background-image: url("/billeder/SVG/trold.svg");
+}
+
+#trold_sprite2 {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-image: url("/billeder/SVG/gråtrold.svg");
 }
 
 #fe_container {

@@ -10,6 +10,7 @@ function nyRand(max) {
 
 const fe1 = document.querySelector("#fe_container");
 const trold1 = document.querySelector("#trold_container");
+const trold2 = document.querySelector("#trold_container2");
 
 window.addEventListener("load", sidenVises);
 
@@ -45,15 +46,22 @@ function startSpil() {
   //Start slide -animationer på elementer
 
   fe1.classList.add("slide", "pos" + nyRand(6), "delay" + nyRand(6), speed);
+  fe1.addEventListener("mousedown", clickFe);
+  fe1.addEventListener("animationiteration", feClickReset);
+
   trold1.classList.add("slide", "pos" + nyRand(6), "delay" + nyRand(6), speed);
+  trold1.addEventListener("mousedown", clickTrold);
+  trold1.addEventListener("animationiteration", troldSlideEnd);
+  //trold1.addEventListener("animationiteration", feClickReset);
+
+  trold2.classList.add("slide", "pos" + nyRand(6), "delay" + nyRand(6), speed);
+  trold2.addEventListener("mousedown", clickTrold);
+  trold2.addEventListener("animationiteration", troldSlideEnd);
 
   //fald animation kørt en gang
   //fald animation kørt en gang
   //timer animation færdig
-  fe1.addEventListener("mousedown", clickFe);
-  trold1.addEventListener("mousedown", clickTrold);
-  fe1.addEventListener("animationiteration", feClickReset);
-  trold1.addEventListener("animationiteration", troldSlideEnd);
+
   //document.querySelector.removeEventListener("mousedown", clickFe);
   //document.querySelector.removeEventListener("mousedown", clickTrold);
 }
@@ -126,6 +134,9 @@ function troldSlideEnd() {
   trold1.offsetLeft;
   trold1.classList.add("slide", "pos" + nyRand(6), speed);
   trold1.addEventListener("mousedown", clickTrold);
+  if (liv <= 0) {
+    stopSpillet();
+  }
 }
 
 function troldClickReset() {
@@ -156,15 +167,22 @@ function stopSpillet() {
 
   //fjern alle eventListerner-ere
   document.querySelector("#time_container").removeEventListener("animationend", stopSpillet);
+  document.querySelector("#time_sprite").classList.remove("timer");
+
+  fe1.classList = "";
+  fe1.firstElementChild.classList = "";
   fe1.removeEventListener("mousedown", clickFe);
-  trold1.removeEventListener("mousedown", clickTrold);
   fe1.removeEventListener("animationiteration", feClickReset);
+  fe1.removeEventListener("animationend", feClickReset);
+
+  trold1.classList = "";
+  trold1.firstElementChild.classList = "";
+  trold1.classList.remove("slide");
+  trold1.removeEventListener("mousedown", clickTrold);
   trold1.removeEventListener("animationiteration", troldSlideEnd);
+  trold1.removeEventListener("animationend", troldClickReset);
 
   //fjern alle animationer
-  document.querySelector("#time_sprite").classList.remove("timer");
-  fe1.classList.remove("slide");
-  trold1.classList.remove("slide");
 
   //[ingen liv tilbage]
   //[ellers]
