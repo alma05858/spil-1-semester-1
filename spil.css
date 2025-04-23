@@ -356,11 +356,11 @@ h3 {
 }
 
 .delay4 {
-  animation-delay: 8s;
+  animation-delay: 2s;
 }
 
 .delay5 {
-  animation-delay: 15s;
+  animation-delay: 0.4s;
 }
 
 .delay6 {
@@ -380,11 +380,11 @@ h3 {
 }
 
 .speed1 {
-  animation-duration: 5s;
+  animation-duration: 3s;
 }
 
 .speed2 {
-  animation-duration: 3s;
+  animation-duration: 2.5s;
 }
 
 .speed3 {
@@ -448,7 +448,7 @@ h3 {
 #trold_container,
 #trold_container2 {
   position: absolute;
-  width: 10%;
+  width: 8%;
   aspect-ratio: 150/180;
   z-index: 100;
   left: -10%;
@@ -472,7 +472,7 @@ h3 {
 #fe_container2,
 #fe_container3 {
   position: absolute;
-  width: 10%;
+  width: 8%;
   aspect-ratio: 150/180;
   z-index: 100;
   left: -10%;

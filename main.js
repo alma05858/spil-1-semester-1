@@ -8,6 +8,8 @@ function nyRand(max) {
   return Math.floor(Math.random() * max) + 1;
 }
 
+//laver mine konstanter
+
 const fe1 = document.querySelector("#fe_container");
 const fe2 = document.querySelector("#fe_container2");
 const fe3 = document.querySelector("#fe_container3");
@@ -18,11 +20,15 @@ window.addEventListener("load", sidenVises);
 
 function sidenVises() {
   console.log("sidenVises");
+  // Skjul andre skærme
   document.querySelector("#game_over").classList.add("hide");
   document.querySelector("#level_complete").classList.add("hide");
   document.querySelector("#intro").classList.add("hide");
+
+  // Vis start skærm
   document.querySelector("#start").classList.remove("hide");
 
+  // Tryk på startknap
   document.querySelector("#start_knap").addEventListener("click", pitch);
 }
 
@@ -40,18 +46,23 @@ function pitch() {
 }
 
 function startSpil() {
-  //skjul andre skærme
   console.log("startSpil");
 
+  //skjul andre skærme
   document.querySelector("#game_over").classList.add("hide");
   document.querySelector("#level_complete").classList.add("hide");
   document.querySelector("#start").classList.add("hide");
   document.querySelector("#intro").classList.add("hide");
 
-  //nustil point og liv
-  points = 0;
+  // start baggrundsmusik
+  document.querySelector("#baggrund_sound").currentTime = 0;
+  document.querySelector("#baggrund_sound").volume = 0.5;
+  document.querySelector("#baggrund_sound").play();
 
+  //nustil point og liv
   //skriv point og lyd ud
+  points = 0;
+  document.querySelector("#points").textContent = points;
   liv = 3;
   document.querySelector("#liv1").classList.remove("life_loss");
   document.querySelector("#liv2").classList.remove("life_loss");
@@ -64,7 +75,7 @@ function startSpil() {
   document.querySelector("#time_sprite2").classList.add("timer");
   //timer done
   document.querySelector("#time_container").addEventListener("animationend", stopSpillet);
-  //random position og random delay
+
   //Random position og random delay
   //Start slide -animationer på elementer
 
@@ -88,27 +99,27 @@ function startSpil() {
   trold2.classList.add("slide", "pos" + nyRand(6), "delay" + nyRand(6), speed);
   trold2.addEventListener("mousedown", clickTrold);
   trold2.addEventListener("animationiteration", troldSlideEnd);
-
-  //fald animation kørt en gang
-  //fald animation kørt en gang
-  //timer animation færdig
-
-  //document.querySelector.removeEventListener("mousedown", clickFe);
-  //document.querySelector.removeEventListener("mousedown", clickTrold);
 }
 
 function clickFe() {
-  //skjul andre skærme
   console.log("clickFe");
-  //du mister et point
-  //skriv point ud
-  //afspil græde lyd
-  //start feForsvind animation igen
-  //feForsvind -animation færdig
-  points--;
+
+  //start feForsvind animation
   this.classList.add("stop");
+  //feForsvind -animation færdig
   this.firstElementChild.classList.add("gone");
+
+  //afspil fe lyd
+  document.querySelector("#fe_sound").currentTime = 0;
+  document.querySelector("#fe_sound").volume = 1;
+  document.querySelector("#fe_sound").play();
+
+  //du mister et point
+  points--;
+  //skriv point ud
   document.querySelector("#points").textContent = points;
+
+  // start fe slide animation igen
   this.addEventListener("animationend", feClickReset);
 }
 
@@ -118,32 +129,40 @@ function feSlideEnd() {
 }
 
 function feClickReset() {
-  //skjul andre skærme
   console.log("feClickReset");
+
+  // fjerner alle class på min fe container og sprite
   this.classList = "";
   this.firstElementChild.classList = "";
+
+  // sikre mine animationer bliver nulstillet
+  this.offsetLeft;
+
   //vis element igen
   //ny random position
   //genstart slide -animation
-  this.offsetLeft;
   this.classList.add("slide", "pos" + nyRand(6), speed);
   this.addEventListener("mousedown", clickFe);
 }
 
 function clickTrold() {
-  //skjul andre skærme
   console.log("clickTrold");
-  //får et point
-  //skriv point ind
-  //afspil trylle puf lyd
+
   //troldForsvind -animation
-  //troldForsvind -animation færdig
-  points++;
   this.classList.add("stop");
+  //troldForsvind -animation færdig
   this.firstElementChild.classList.add("gone");
+
+  //afspil trylle puf lyd
+  document.querySelector("#trold_sound").currentTime = 0;
+  document.querySelector("#trold_sound").play();
+
+  //får et point
+  points++;
+  //skriv point ind
   document.querySelector("#points").textContent = points;
-  //ingen liv tilbage
-  this.addEventListener("animationend", troldClickReset);
+
+  // ændre hastighed ifh til signing af point
   if (points >= 4) {
     speed = "speed3";
     console.log("speed er nu på speed3 ");
@@ -151,20 +170,29 @@ function clickTrold() {
     console.log("speed er nu " + speed);
     speed = "speed2";
   }
+  // start trold slide animation igen
+  this.addEventListener("animationend", troldClickReset);
 }
 
 function troldSlideEnd() {
   console.log("troldSlideEnd");
+
+  // du mister et liv
   document.querySelector("#liv" + liv).classList.add("life_loss");
   liv--;
+
+  // fjerner alle class på min fe container og sprite
   this.classList = "";
   this.firstElementChild.classList = "";
+
   //vis element igen
   //ny random position
   //genstart slide -animation
   this.offsetLeft;
   this.classList.add("slide", "pos" + nyRand(6), speed);
   this.addEventListener("mousedown", clickTrold);
+
+  //ingen liv tilbage gå til stop spil
   if (liv <= 0) {
     stopSpillet();
   }
@@ -172,33 +200,30 @@ function troldSlideEnd() {
 
 function troldClickReset() {
   console.log("troldClickReset");
+  // fjerner alle class på min fe container og sprite
   this.classList = "";
   this.firstElementChild.classList = "";
+
+  // sikre mine animationer bliver nulstillet
+  this.offsetLeft;
+
   //vis element igen
   //ny random position
   //genstart slide -animation
-  this.offsetLeft;
   this.classList.add("slide", "pos" + nyRand(6), speed);
   this.addEventListener("mousedown", clickTrold);
 }
 
 function troldSlideReset() {
   console.log("troldSlideReset");
-  //du mister et liv
-  //skriv liv ud
-  //vis element igen
-  //ny random position
-  //genstart fald -animation
-  //ingen liv tilbage
-  //slide -animation kørt en gang
 }
 
 function stopSpillet() {
   console.log("stopSpillet");
 
-  //fjern alle eventListerner-ere
+  //fjern alle eventListerner-ere og classes og animationer
   document.querySelector("#time_container").removeEventListener("animationend", stopSpillet);
-  document.querySelector("#time_sprite").classList.remove("timer");
+  document.querySelector("#time_sprite2").classList.remove("timer");
 
   fe1.classList = "";
   fe1.firstElementChild.classList = "";
@@ -231,11 +256,10 @@ function stopSpillet() {
   trold2.removeEventListener("mousedown", clickTrold);
   trold2.removeEventListener("animationiteration", troldSlideEnd);
   trold2.removeEventListener("animationend", troldClickReset);
-  //fjern alle animationer
 
-  //[ingen liv tilbage]
-  //[ellers]
-  //point > 10
+  //[ingen liv tilbage] gå til gameover
+  //[hvis liv er over 3 gå til level complete
+  //ellers gå til gameover
   if (liv <= 0) {
     gameOver();
   } else if (points >= 3) {
