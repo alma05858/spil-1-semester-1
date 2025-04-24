@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 20010904//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" width="8in" height="6in" viewBox="0 0 2000 1500" role="img" aria-labelledby="title desc">
+  <title id="title">Minimalist Kawaii</title>
+  <desc id="desc">Illustration of a kawaii face (rounded eyes, rosey cheeks, smiling mouth), drawn by Alvaro Montoro</desc>
+  <path d="M 0,0 2000,0 2000,1500 0,1500" fill="#beeeef" />
+  <g class="eye-1">
+    <ellipse cx="915" cy="783" rx="32" ry="20" fill="#ff000033" />
+    <circle cx="940" cy="750" r="25" fill="#000"/>
+    <circle cx="930" cy="752" r="10" fill="#fff"/>
+    <circle cx="935" cy="735" r="6" fill="#fff"/>
+  </g>
+  <g class="eye-2">
+    <ellipse cx="1085" cy="783" rx="32" ry="20" fill="#ff000033" />
+    <circle cx="1060" cy="750" r="25" fill="#000"/>
+    <circle cx="1050" cy="751" r="10" fill="#fff"/>
+    <circle cx="1057" cy="735" r="6" fill="#fff"/>
+  </g>
+  <path fill="none" stroke="#000" stroke-width="10" d="M 975,775 C 975,792 990,800 1000,800 1010,800 1025,792 1025,775" />
+</svg>

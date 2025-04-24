@@ -13,7 +13,7 @@ img {
 /************ nav bar *************/
 
 header {
-  position: sticky;
+  position: relative;
   top: 0;
   display: flex;
   justify-content: space-between;
@@ -67,11 +67,67 @@ nav {
 
 .menu a.active {
   border-bottom: 3px solid #ec6080;
+  padding-bottom: 5px;
 }
 
-.menu a.active {
-  border-bottom: 3px solid #ec6080;
-  padding-bottom: 5px;
+.burger {
+  display: none;
+  width: 30px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.burger .line {
+  width: 100%;
+  height: 2px;
+  background-color: #ec6080;
+  margin-bottom: 5px;
+  transition: 0.2s linear;
+}
+
+@media (max-width: 800px) {
+  .menu {
+    display: none;
+  }
+  .burger {
+    display: block;
+  }
+  .burger.active .line:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+    transition: 0.2s linear;
+  }
+
+  .burger.active .line:nth-child(2) {
+    opacity: 0;
+    transition: 0.15s linear;
+  }
+
+  .burger.active .line:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+    transition: 0.2s linear;
+  }
+
+  nav.active .menu {
+    display: block;
+    background-color: #ffffff;
+    position: absolute;
+    top: 78px;
+    left: 0;
+    width: 100%;
+    z-index: 10000;
+  }
+
+  nav.active .menu li {
+    margin: 10px 20px;
+  }
+
+  nav.active .menu a {
+    font-size: 24px;
+  }
+
+  .menu a.active {
+    border-bottom: 0;
+  }
 }
 
 /***********************************/
@@ -80,13 +136,30 @@ h1 {
   font-family: "Lato", sans-serif;
   font-weight: 700;
   font-style: normal;
+  font-size: xx-large;
 }
 
 h2,
 h3 {
   font-family: "Lato", sans-serif;
-  font-weight: 400;
+  font-weight: 700;
   font-style: normal;
+  margin-top: 20px;
+}
+
+p {
+  font-family: "Lato", sans-serif;
+  margin: 20px 0 35px 0;
+  max-width: 80ch;
+}
+
+.asset-side,
+.grafik-side,
+.forside-side,
+.teknik-side {
+  padding: 60px 20px;
+  max-width: 1300px;
+  margin: auto;
 }
 
 #pitch {
@@ -95,7 +168,7 @@ h3 {
   position: absolute;
   top: 0;
   left: 0;
-  background-image: url(/billeder/SVG/pitch2.svg);
+  background-image: url("billeder/SVG/pitch2.svg");
   background-size: cover;
 }
 
@@ -121,7 +194,7 @@ h3 {
   left: 0;
   background-size: cover;
   z-index: 1000;
-  background-image: url(billeder/SVG/startskærm.svg);
+  background-image: url("billeder/SVG/startskærm.svg");
 }
 
 #start_knap {
@@ -157,7 +230,7 @@ h3 {
   position: absolute;
   top: 20%;
   left: 31.5%;
-  background-image: url(billeder/SVG/intro.svg);
+  background-image: url("billeder/SVG/intro.svg");
 }
 
 #intro_knap {
@@ -193,7 +266,7 @@ h3 {
   position: absolute;
   top: 20%;
   left: 31.5%;
-  background-image: url(billeder/SVG/gaveoverskærm.svg);
+  background-image: url("billeder/SVG/gaveoverskærm.svg");
 }
 
 #game_over_knap {
@@ -223,7 +296,7 @@ h3 {
   position: absolute;
   top: 20%;
   left: 31.5%;
-  background-image: url(billeder/SVG/game_complete_skærm.svg);
+  background-image: url("billeder/SVG/game_complete_skærm.svg");
 }
 
 #level_complete_knap {
@@ -251,7 +324,7 @@ h3 {
   position: absolute;
   top: 0;
   left: 0;
-  background-image: url("/billeder/SVG/baggrund.svg");
+  background-image: url("billeder/SVG/baggrund.svg");
   background-size: cover;
 }
 
@@ -270,7 +343,7 @@ h3 {
   position: absolute;
   top: 55%;
   left: 82%;
-  background-image: url(billeder/SVG/prinsesse.svg);
+  background-image: url("billeder/SVG/prinsesse.svg");
 }
 
 #game_ui {
@@ -380,15 +453,15 @@ h3 {
 }
 
 .speed1 {
-  animation-duration: 3s;
+  animation-duration: 3.5s;
 }
 
 .speed2 {
-  animation-duration: 2.5s;
+  animation-duration: 3s;
 }
 
 .speed3 {
-  animation-duration: 2s;
+  animation-duration: 2.5s;
 }
 
 #score_board {
@@ -397,7 +470,7 @@ h3 {
   left: 8%;
   aspect-ratio: 105/270;
   width: 3%;
-  background-image: url(/billeder/SVG/trold.svg);
+  background-image: url("billeder/SVG/trold.svg");
   background-size: 100%;
   background-repeat: no-repeat;
 }
@@ -408,7 +481,7 @@ h3 {
   aspect-ratio: 76/67;
   top: 23%;
   left: 120%;
-  background-image: url(/billeder/SVG/kryds.svg);
+  background-image: url("billeder/SVG/kryds.svg");
   background-size: cover;
 }
 
@@ -437,7 +510,7 @@ h3 {
 #liv3 {
   width: 25%;
   aspect-ratio: 645/585;
-  background-image: url(/billeder/SVG/Tegnebræt\ 4.svg);
+  background-image: url("billeder/SVG/Tegnebræt\ 4.svg");
   background-size: cover;
 }
 
@@ -458,14 +531,14 @@ h3 {
   width: 100%;
   height: 100%;
   background-size: cover;
-  background-image: url("/billeder/SVG/trold.svg");
+  background-image: url("billeder/SVG/trold.svg");
 }
 
 #trold_sprite2 {
   width: 100%;
   height: 100%;
   background-size: cover;
-  background-image: url("/billeder/SVG/gråtrold.svg");
+  background-image: url("billeder/SVG/graatrold.svg");
 }
 
 #fe_container,
@@ -481,19 +554,19 @@ h3 {
   width: 100%;
   height: 100%;
   background-size: cover;
-  background-image: url("/billeder/SVG/fe.svg");
+  background-image: url("billeder/SVG/fe.svg");
 }
 #fe_sprite2 {
   width: 100%;
   height: 100%;
   background-size: cover;
-  background-image: url("/billeder/SVG/feblå.svg");
+  background-image: url("billeder/SVG/feblaa.svg");
 }
 #fe_sprite3 {
   width: 100%;
   height: 100%;
   background-size: cover;
-  background-image: url("/billeder/SVG/orangefe.svg");
+  background-image: url("billeder/SVG/orangefe.svg");
 }
 
 .slide {
@@ -578,48 +651,44 @@ h3 {
 /*********** Assetlist **************/
 
 .asset-side img {
-  margin-top: 100px;
-  margin-bottom: 100px;
+  margin-top: 50px;
+  margin-bottom: 50px;
 }
 
-#fe_container_assets {
-  background-size: cover;
-  display: flex;
-  flex-direction: row;
-  gap: 40px;
+.characters img {
+  width: 300px;
+  align-self: center;
 }
 
-#game-result-container {
-  display: flex;
-  flex-direction: row;
-  gap: 40px;
+.ui_elementer div img {
+  width: 300px;
+  height: 200px;
 }
-
-#game-result,
-#game-result2,
-#pitch-intro {
-  text-align: center;
-  width: 200px;
-}
-
-#game-result img,
-#game-result2 img,
-#pitch-intro img {
-  width: 100%;
-  height: auto;
-  margin-top: 2px;
-}
-
 /************************************/
 
 /********* Grafik side *************/
 
-.grafik-side img {
-  margin: 15px 0 150px 0;
+.skitser img {
+  align-self: center;
+  margin-top: 20px;
 }
 
-.grafik-side h3 {
-  margin-left: 15px;
-}
+@media (width > 700px) {
+  .grid_1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+  }
 
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .skitser img {
+    width: 500px;
+    height: 400px;
+  }
+}
 /********* Grafik side *************/

@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Fairy rescue</title>
+    <link rel="icon" href="billeder/SVG/hjerte.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Gorditas:wght@400;700&display=swap" rel="stylesheet">
@@ -31,6 +32,12 @@
                 <li><a href="teknik.html">Teknik</a></li>
             </ul>
 
+            <div class="burger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+
         </nav>
     </header>
 
@@ -38,16 +45,23 @@
 
         <h1>Assetlist</h1>
 
-        <h2>Forsidebilldet med pitch</h2>
-        <img src="billeder/SVG/pitch2.svg" alt="Forsidebilldet">
+        <div class="grid_1-1-1">
 
-        <h2>Startskærm</h2>
-        <img src="billeder/SVG/startskærm.svg" alt="Startskærm">
+            <div>
+                <h2>Forsidebilldet med pitch</h2>
+                <img src="billeder/SVG/pitch2.svg" alt="Forsidebilldet">
+            </div>
+            <div>
+                <h2>Startskærm</h2>
+                <img src="billeder/SVG/startskærm.svg" alt="Startskærm">
+            </div>
+            <div>
+                <h2>Baggrundsbilledet</h2>
+                <img src="billeder/SVG/baggrund.svg" alt="Baggrundsbilledet">
+            </div>
+        </div>
 
-        <h2>Baggrundsbilledet</h2>
-        <img src="billeder/SVG/baggrund.svg" alt="Baggrundsbilledet">
-
-        <div id="game-result-container">
+        <div class="grid_1-1-1">
 
             <div id="game-result">
 
@@ -77,40 +91,45 @@
         </div>
 
         <h2>Spillets elementer</h2>
+        <h3>Spillets hovedperson der står i forgrunden, som er en passiv illustartion. Feerne, som er vores gode
+            elementer og troldene, som er vores onde elementer.</h3>
+        <div class="grid_1-1-1 characters">
 
-        <h3>Spillets hovedperson der står i forgrunden, som er en passiv illustartion</h3>
-        <img src="billeder/SVG/prinsesse.svg" alt="Prinsesse">
+            <img src="billeder/SVG/prinsesse.svg" alt="Prinsesse">
 
-        <div id="fe_container_assets">
 
-            <h3>Feerne, som er vores gode elementer</h3>
+            <img src="billeder/SVG/trold.svg" alt="Grøn trold">
+            <img src="billeder/SVG/graatrold.svg" alt="Grå trold">
 
-            <div id="fe1">
-                <img src="billeder/SVG/fe.svg" alt="Lyserød fe">
-            </div>
-            <div id="fe2">
-                <img src="billeder/SVG/feblå.svg" alt="Blå fe">
-            </div>
-            <div id="fe3">
-                <img src="billeder/SVG/orangefe.svg" alt="Orange fe">
-            </div>
+            <img src="billeder/SVG/fe.svg" alt="Lyserød fe">
+
+
+            <img src="billeder/SVG/feblaa.svg" alt="Blå fe">
+
+
+            <img src="billeder/SVG/orangefe.svg" alt="Orange fe">
+
 
         </div>
 
-        <h3>Troldene, som er vores onde elementer</h3>
-        <img src="billeder/SVG/trold.svg" alt="Grøn trold">
-        <img src="billeder/SVG/gråtrold.svg" alt="Grå trold">
+
 
         <h2>UI-elementer</h2>
 
-        <h3>Point</h3>
-        <img src="billeder/SVG/trold.svg" alt="Trold som points">
-
-        <h3>Liv</h3>
-        <img src="billeder/SVG/livassets.svg" alt="Liv som hjerter">
-
-        <h3>Tid</h3>
-        <img src="billeder/SVG/sand.svg" alt="Timeglas">
+        <div class="grid_1-1-1 ui_elementer">
+            <div>
+                <h3>Point</h3>
+                <img src="billeder/SVG/trold.svg" alt="Trold som points">
+            </div>
+            <div>
+                <h3>Liv</h3>
+                <img src="billeder/SVG/livassets.svg" alt="Liv som hjerter">
+            </div>
+            <div>
+                <h3>Tid</h3>
+                <img src="billeder/SVG/sand.svg" alt="Timeglas">
+            </div>
+        </div>
 
         <h2>Lydfiler</h2>
         <audio src="/sounds/trold_lyd.mp3" id="trold_sound" controls></audio>
@@ -123,6 +142,7 @@
     </main>
 
     <script src="main.js"></script>
+    <script src="burger.js"></script>
 </body>
 
 </html>

@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Fairy rescue</title>
+    <link rel="icon" href="billeder/SVG/hjerte.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Gorditas:wght@400;700&display=swap" rel="stylesheet">
@@ -28,12 +29,106 @@
                 <li><a href="teknik.html" class="active">Teknik</a></li>
             </ul>
 
+            <div class="burger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+
         </nav>
     </header>
 
-    <main>
+    <main class="teknik-side">
+
 
         <h1>Teknisk dokumentation</h1>
+
+        <div>
+
+            <div>
+                <h3>Gode og dårlige ting i mit spil:</h3>
+
+                <p>De gode er mine feer, som skal komme sikkert ind i prinsessen kongeriget/ siden af skærmen, man
+                    mister
+                    point
+                    hvis man kommer til at klikke
+                    på en fe.</p>
+
+                <p>De onde er troldeme som efterfølger feerne og hvor man mister liv når de når til prinsessen
+                    kongeriget/enden
+                    af skærmen.
+                    Derimod får man point når man klikker på dem.</p>
+
+            </div>
+
+            <div>
+                <h3>Elementernes bevægelse:</h3>
+
+                <p>Både feerne og troldene bevæger sig fra venstre højre side. Målet er for feerne at komme hen til
+                    enden af
+                    højre side, som er prinsessen kongeriget. De kommer ind på forskellige positioner fra venstre side
+                    med
+                    et
+                    random delay. </p>
+
+            </div>
+
+            <div>
+
+                <h3>Hvad sker der når man klikker? Og hvad hvis man ikke når at klikke?</h3>
+
+                <p>Hvis du klikker på en fe mister du et point, da feerne er de gode feer som man skal redde. Hvis man
+                    klikker
+                    på troldene modtager man et point, da de er de onde karaktere og det er dem man skal eliminere i
+                    spillet.
+                    Hvis troldene tilgænggeld når enden af skærmen mister man et liv, da de ikke må nå ind i kongeriget.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>Hvordan forsvinder elementerne når man klikker på dem?</h3>
+
+                <p>Elementerne forsvinder med en roterende animation der gør dem mindre imens, hvis det er en fe kommer
+                    der
+                    en
+                    græde lyd og hvis det er en trold kommer der en brumme lyd.</p>
+
+            </div>
+
+            <div>
+
+                <h3>Hvordan kommer elementerne igen?</h3>
+
+                <p>Elementerne kører i et loop konstant fra højre side. </p>
+
+            </div>
+
+            <div>
+
+                <h3>Hvordan vises tid, point og liv?</h3>
+
+                <p>Point vises som antal af trolde man har elemineret, Liv vises som hjerter og tid vises som et
+                    timeglas.
+                    De er
+                    allesammen positioneret øverst i venstre hjørne af siden.</p>
+
+            </div>
+
+            <div>
+
+                <h3>Hvordan vinder eller taber man spillet?</h3>
+
+                <p>Man vinder spillet ved at få 10 point eller mere inden tiden er gået. Man taber hvis man mister sine
+                    3
+                    liv,
+                    eller man ikke når at få nok point inden tiden er gået.</p>
+
+            </div>
+
+        </div>
+
 
         <h2>Aktivitets diagram</h2>
 
@@ -47,6 +142,7 @@
     </main>
 
     <script src="main.js"></script>
+    <script src="burger.js"></script>
 </body>
 
 </html>
