@@ -119,6 +119,9 @@ function clickFe() {
   //skriv point ud
   document.querySelector("#points").textContent = points;
 
+  // ikke klik på feen flere gange
+  this.removeEventListener("mousedown", clickFe);
+
   // start fe slide animation igen
   this.addEventListener("animationend", feClickReset);
 }
@@ -170,6 +173,9 @@ function clickTrold() {
     console.log("speed er nu " + speed);
     speed = "speed2";
   }
+
+  // ikke klik på trolden flere gange
+  this.removeEventListener("mousedown", clickTrold);
   // start trold slide animation igen
   this.addEventListener("animationend", troldClickReset);
 }
@@ -262,7 +268,7 @@ function stopSpillet() {
   //ellers gå til gameover
   if (liv <= 0) {
     gameOver();
-  } else if (points >= 3) {
+  } else if (points >= 10) {
     levelComplete();
   } else {
     gameOver();

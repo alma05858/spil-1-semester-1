@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 20010904//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" width="8in" height="5.33333in" viewBox="0 0 2400 1600" role="img" aria-labelledby="title desc">
+   <title id="title">Chibi</title>
+   <desc id="desc">Cartoon of a girl in a cute kawaii manga style, drawn by Alvaro Montoro</desc>
+   <defs>
+      <clipPath id="hair-back-clip">
+         <path fill="#0000" d="M 442,1647 C 487,1521 597,1486 631,1474 619,1455 627,1425 636,1415 557,1371 540,1214 662,1166 407,1059 431,713 670,622 601,401 817,230 1012,327 1121,155 1317,202 1375,239 1519,185 1679,294 1697,431 1885,429 2024,669 1828,827 1959,907 1912,1077 1788,1108 1872,1196 1864,1330 1818,1386 1914,1459 1959,1545 1971,1621" />
+      </clipPath>
+      <clipPath id="neck-skin-clip">
+         <path fill="#0000" d="M 848,1619 C 1035,1563 1081,1602 1065,1368 1049,1134 1360,1150 1349,1379 1338,1600 1369,1565 1567,1611" />
+      </clipPath>
+      <clipPath id="face-skin-clip">
+         <path fill="#ffcca9" d="M 1216,463 C 1070,463 821,551 820,819 819,1087 929,1249 953,1283 977,1317 1071,1436 1218,1432 1365,1428 1432,1321 1471,1275 1510,1229 1627,992 1595,683 1465,463 1252,463 1252,463" />
+      </clipPath>
+      <filter id="blur5">
+         <feGaussianBlur in="SourceGraphic" stdDeviation="5" />
+      </filter>
+      <filter id="blur10">
+         <feGaussianBlur in="SourceGraphic" stdDeviation="10" />
+      </filter>
+      <filter id="blur30">
+         <feGaussianBlur in="SourceGraphic" stdDeviation="30" />
+      </filter>
+      <filter id="blur50">
+         <feGaussianBlur in="SourceGraphic" stdDeviation="50" />
+      </filter>
+   </defs>
+   <g stroke="black" stroke-width="0">
+      <path id="hair-black" fill="#000" stroke-width="3" d="M 441,1632 C 485,1531 557,1489 622,1471 610,1453 622,1420 627,1416 525,1341 566,1199 649,1166 373,1023 452,706 662,618 591,384 836,229 1008,318 1133,144 1314,200 1377,232 1490,191 1667,246 1701,428 1969,443 1977,729 1843,826 1971,913 1908,1076 1797,1110 1879,1192 1868,1333 1826,1384 1917,1458 1968,1542 1978,1622" />
+      <path id="hair-color" fill="#cc88cc" d="M 442,1647 C 487,1521 597,1486 631,1474 619,1455 627,1425 636,1415 557,1371 540,1214 662,1166 407,1059 431,713 670,622 601,401 817,230 1012,327 1121,155 1317,202 1375,239 1519,185 1679,294 1693,435 1885,429 2024,669 1828,827 1959,907 1912,1077 1785,1106 1872,1196 1864,1330 1816,1386 1914,1459 1959,1545 1971,1621" />
+      <path id="hair-dark2" fill="#bb77bb" filter="url(#blur50)" clip-path="url(#hair-back-clip)" d="M 1556,892 C 1588,1096 1512,1376 1408,1440 1544,1444 1664,1628 1636,1748 1804,1932 780,1796 792,1704 804,1612 948,1412 952,1412 956,1412 884,1320 880,1052 876,784 1051,949 1051,949 1051,949 1051,1002 1051,1002 M 1880,1642 C 1877,1517 1811,1424 1765,1378 1787,1289 1802,1196 1730,1115 1866,1061 1898,907 1775,820 1901,702 1930,528 1698,428 1752,348 2039,368 2039,368 2039,368 2174,1049 2174,1049 2174,1049 2318,1735 2318,1735" />
+      <path id="hair-light" fill="#dd99dd" filter="url(#blur50)" clip-path="url(#hair-back-clip)" d="M 540,1656 C 542,1559 591,1524 645,1503 597,1468 649,1432 658,1423 582,1348 589,1211 715,1168 538,1102 490,773 699,631 651,388 848,310 1007,329 993,241 960,218 960,218 960,218 339,289 339,289 339,289 335,1666 335,1666" />
+      <path id="neck-line" stroke-width="7" fill="#000" d="M 860,1607 C 1011,1567 1087,1604 1057,1356 1027,1108 1416,1002 1358,1345 1330,1602 1378,1565 1560,1606" />
+      <path id="neck-skin" fill="#ffcca9" d="M 848,1619 C 1035,1563 1081,1602 1065,1368 1049,1134 1360,1150 1349,1379 1338,1600 1369,1565 1567,1611" />
+      <path id="neck-shadow" filter="url(#blur30)" clip-path="url(#neck-skin-clip)" fill="#ffbc9a" d="M 1052,1327 C 1104,1501 1245,1662 1361,1350" />
+      <path id="ears-black" stroke-width="3" fill="#000" d="M 1580,853 C 1664,960 1635,1249 1451,1242 1267,1235 1213,1263 970,1239 733,1247 753,864 854,845" />
+      <path id="ear-skin" fill="#ffcca9" d="M 859,842 C 733,925 785,1208 922,1229 1060,1250 1368,1282 1487,1231 1612,1210 1664,989 1576,858" />
+      <path id="ear-lobule" fill="#ffbc9a" filter="url(#blur30)" d="M 865,1071 C 830,1102 848,1154 900,1152 952,1151 1464,1167 1510,1160 1557,1153 1570,1126 1554,1084" />
+      <path id="ear-lobule" fill="none" stroke="black" stroke-width="5" d="M 865,1071 C 830,1102 848,1154 900,1152 952,1151 1464,1167 1510,1160 1557,1153 1570,1126 1554,1084" />
+      <path id="ear-lines"  fill="none" stroke="black" stroke-linecap="round" stroke-width="5" d="M 1581,1078  C 1596,1035 1593,1000 1566,970M 826,1064 C 810,1017 817,987 841,949" />
+      <path id="hairburn-hair" fill="#cc88cc" d="M 776,799 C 777,925 794,1006 981,1005 1168,1004 1432,989 1526,962 1620,935 1638,900 1638,804" />
+      <path id="hairburn-line" fill="#000" stroke="black" stroke-width="0" d="M 1542,960 C 1616,942 1641,888 1638,839 1632,867 1630,921 1552,949 1474,977 924,1002 860,982 796,962 784,896 776,826 772,919 804,974 871,994" />
+      <path id="face-black" fill="#000" stroke="black" stroke-width="4" d="M 1209,444 C 1008,442 837,592 817,794 797,996 897,1277 1021,1369 1145,1461 1268,1476 1399,1365 1530,1254 1610,1006 1604,802 1598,598 1385,445 1234,445" />
+      <path id="face-skin" fill="#ffcca9" d="M 1216,463 C 1070,463 821,551 820,819 819,1087 929,1249 953,1283 977,1317 1071,1436 1218,1432 1365,1428 1432,1321 1471,1275 1510,1229 1627,992 1595,683 1465,463 1252,463 1252,463" />
+      <path id="face-shadow" fill="#ffbc9a" filter="url(#blur30)" clip-path="url(#face-skin-clip)" d="M 803,843 C 896,657 961,587 1018,581 1035,600 1182,629 1226,558 1309,615 1425,676 1525,669 1576,714 1610,837 1610,886 1610,935 1749,637 1749,637 1749,637 1210,332 1209,332 1208,332 733,556 732,556" />
+      <path id="forehead-hair-black" fill="#000" stroke-width="1" clip-path="url(#face-skin-clip)" d="M 848,558 C 978,595 1110,551 1156,474 1145,515 1147,551 1076,574 1151,590 1242,535 1243,488 1327,616 1499,663 1612,661 1725,659 1381,347 1381,347 1381,347 866,453 866,453" />
+      <path id="forehead-hair" fill="#cc88cc" stroke="black" stroke-width="1" clip-path="url(#face-skin-clip)" d="M 842,548 C 929,587 1120,567 1164,447 1159,513 1149,546 1091,573 1129,574 1242,548 1239,466 1280,575 1479,659 1602,656 1725,654 1441,409 1441,409 1441,409 903,426 903,426" />
+      <path id="hair-band" fill="#e72445" stroke="black" stroke-width="6" d="M 1603.5,815 C 1642,528 1381,405 1201,407 1021,408 763,536 816,844 809,615 1009,479 1201,480 1393,480 1584,587 1603.5,815Z" />
+      <path id="eye-shadow-1" filter="url(#blur30)" fill="#ffbc9aaa" d="M 943,984 C 881,807 940,744 1044,740 1156,740 1137,897 1131,949" />
+      <path id="eye-shadow-2" filter="url(#blur30)" fill="#ffbc9aaa" d="M 1457,984 C 1519,807 1560,744 1356,740 1244,740 1263,897 1280,949" />
+      <circle id="cheek-1" fill="#ff00000a" cx="946" cy="1105" r="200" filter="url(#blur50)" clip-path="url(#face-skin-clip)" />
+      <circle id="cheek-2" fill="#ff00000a" cx="1470" cy="1105" r="200" filter="url(#blur50)" clip-path="url(#face-skin-clip)" />
+      <path id="eyebrow-1" fill="#cc88cc" stroke="black" stroke-width="5.5" d="M 1134,763 C 1040,715 944,753 907,789 946,730 1033,726 1051,726 1069,725 1136,724 1134,763Z" />
+      <path id="eyebrow-2" fill="#cc88cc" stroke="black" stroke-width="5.5" d="M 1285,759 C 1386,720 1485,755 1515,797 1478,713 1281,706 1285,758Z" /> 
+      <path id="nose-shadow" fill="#ffbc9a" filter="url(#blur10)" d="M 1170,1110 C 1161,1120 1223,1119 1245,1110 1257,1119 1224,1163 1205,1150 1187,1142 1160,1121 1170,1110Z" />
+      <path id="nose-lines" stroke-linecap="round" fill="none" stroke="black" stroke-width="3" d="M 1182,1122 C 1182,1122 1219,1101 1219,1101M 1201,1121 C 1201,1121 1232,1110 1232,1110" />
+      <path id="eye-line" fill="none" stroke="black" stroke-width="5" stroke-linecap="round" d="M 989,822 C 1009,811 1052,805 1082,822M 1334,822 C 1357,807 1405,807 1428,822" />
+      <path id="eye-lash-1" fill="#000" d="M 927,903 C 927,903 944,861 984,836 1025,811 1072,824 1087,835 1102,845 1138,871 1131,943 1124,1014 1070,1031 994,1037 923,992 931,934 943,898 937,904 928,934 928,934" />
+      <path id="eye-white-1" fill="#fff" d="M 1096,1034 C 1139,985 1143,928 1109,884 1076,840 1011,849 987,864 963,879 933,921 942,965 950,1009 984,1046 1022,1049 1060,1051 1081,1046 1096,1033" />
+      <path id="eye-lash-2" fill="#000" d="M 1487,935 C 1487,932 1479,907 1472,897 1476,918 1497,961 1449,1014 1400,1029 1387,1030 1297,998 1250,864 1327,827 1370,821 1413,815 1473,856 1487,902" />
+      <path id="eye-white-2" fill="#fff" d="M 1325,1035 C 1266,991 1278,908 1312,877 1345,846 1399,843 1428,863 1456,883 1481,927 1473,970 1464,1012 1419,1071 1334,1041" />
+      <ellipse id="eye-color-1" cx="1050" cy="960" rx="75" ry="90" fill="#000" />
+      <ellipse id="eye-color-2" cx="1365" cy="960" rx="75" ry="90" fill="#000" />
+      <ellipse id="eye-pupil-1" cx="1051" cy="963" rx="48" ry="60" fill="#a359a3" filter="url(#blur5)" />
+      <ellipse id="eye-pupil-2" cx="1365" cy="963" rx="48" ry="60" fill="#a359a3" filter="url(#blur5)" />
+      <ellipse id="eye-dark-1" cx="1043" cy="945" rx="55" ry="65" fill="#000" />
+      <ellipse id="eye-dark-2" cx="1375" cy="945" rx="55" ry="65" fill="#000" />
+      <circle id="eye-spark-1-1" cx="1014" cy="930" r="25" fill="#fff" />
+      <circle id="eye-spark-1-2" cx="1046" cy="896" r="13" fill="#fff" />
+      <ellipse id="eye-spark-1-3" cx="1080" cy="972" rx="26" ry="33" fill="#fff" />
+      <circle id="eye-spark-2-1" cx="1327" cy="930" r="25" fill="#fff" />
+      <circle id="eye-spark-2-2" cx="1360" cy="896" r="13" fill="#fff" />
+      <ellipse id="eye-spark-1-3" cx="1393" cy="977" rx="26" ry="33" fill="#fff" />
+      <circle id="freckle-1" cx="972" cy="1100" r="7" fill="#ffbc9a" />
+      <circle id="freckle-2" cx="1012" cy="1080" r="7" fill="#ffbc9a" />
+      <circle id="freckle-3" cx="1052" cy="1092" r="7" fill="#ffbc9a" />
+      <circle id="freckle-4" cx="1367" cy="1092" r="7" fill="#ffbc9a" />
+      <circle id="freckle-5" cx="1413" cy="1078" r="7" fill="#ffbc9a" />
+      <circle id="freckle-6" cx="1440" cy="1101" r="7" fill="#ffbc9a" />
+      <path id="mouth" fill="none" stroke="black" stroke-width="5" stroke-linecap="round" d="M 1131,1276 C 1135,1281 1149,1288 1167,1293M 1187,1297 C 1216,1301 1251,1298 1285,1278" />
+   </g>
+</svg>
